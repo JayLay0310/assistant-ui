@@ -1,5 +1,17 @@
 # @assistant-ui/react-ai-sdk
 
+## 1.4.6
+
+### Patch Changes
+
+- [#5774](https://github.com/assistant-ui/assistant-ui/pull/5774) [`61d29f4`](https://github.com/assistant-ui/assistant-ui/commit/61d29f4157b525d3e36ac721d1fcef7d1baf987e) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+
+- [#5923](https://github.com/assistant-ui/assistant-ui/pull/5923) [`ab2ee15`](https://github.com/assistant-ui/assistant-ui/commit/ab2ee155f70e93a713daf151f4f50957e0420675) - refactor: the package now re-exports `@assistant-ui/ai-sdk`. all existing imports keep working unchanged. ([@okisdev](https://github.com/okisdev))
+
+- [#5774](https://github.com/assistant-ui/assistant-ui/pull/5774) [`61d29f4`](https://github.com/assistant-ui/assistant-ui/commit/61d29f4157b525d3e36ac721d1fcef7d1baf987e) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+- Updated dependencies [[`d68918e`](https://github.com/assistant-ui/assistant-ui/commit/d68918ee5c862ca6a261a01ea0b961e7b2b66af2), [`ab2ee15`](https://github.com/assistant-ui/assistant-ui/commit/ab2ee155f70e93a713daf151f4f50957e0420675), [`833fbe8`](https://github.com/assistant-ui/assistant-ui/commit/833fbe84f12a23a8caebd121d60a32528e33378d), [`9d920cc`](https://github.com/assistant-ui/assistant-ui/commit/9d920cc89c25459e602ee0c3037b5f84fd626e01), [`0f6e9e9`](https://github.com/assistant-ui/assistant-ui/commit/0f6e9e9b56c648249781cef7689f4587209948d0), [`9ad48f4`](https://github.com/assistant-ui/assistant-ui/commit/9ad48f40006c9d05fcd5a44c1bc47ae1f2e63754), [`be0f698`](https://github.com/assistant-ui/assistant-ui/commit/be0f698c766bff1a667d9ea3ef1f897cee54c540), [`f44163f`](https://github.com/assistant-ui/assistant-ui/commit/f44163f8030e8a12d33f1412de96ecdda4000f7c), [`9bb4735`](https://github.com/assistant-ui/assistant-ui/commit/9bb4735bbec2a22507e4dcad6aa8c691caef0a74)]:
+  - @assistant-ui/ai-sdk@0.0.1
+
 ## 1.4.5
 
 ### Patch Changes
